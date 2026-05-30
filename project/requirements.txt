@@ -1,0 +1,24 @@
+# BrainX v2 Requirements
+# Install: pip install -r requirements.txt
+
+# Core ML
+torch>=2.1.0
+transformers>=4.38.0
+
+# Tokenizer
+tokenizers>=0.15.0
+
+# API server
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+
+# HTTP client (for Groq API)
+requests>=2.31.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Optional: GPU acceleration
+# torch==2.1.0+cu118  # for CUDA 11.8
+# torch==2.1.0+cu121  # for CUDA 12.1
